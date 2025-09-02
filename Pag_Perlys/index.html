@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perly's — Tienda de Ropa infantil</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+
+
+<body>
+
+  <!-- Barra superior (headband con login) -->
+<div class="component-headband">
+  <div class="headband-content">
+     <!-- Menú Hamburguesa -->
+    <div class="menu-hamburger">
+  <!-- Checkbox oculto -->
+  <input type="checkbox" id="menu-toggle" hidden>
+  
+  <!-- Icono de hamburguesa -->
+  <label for="menu-toggle" class="menu-icon">
+    <img src="img/menu.png" alt="Menú">
+  </label>
+
+  <!-- Opciones del menú -->
+  <ul class="menu-dropdown">
+    <li><a href="#inicio">Inicio</a></li>
+    <li><a href="#productos">Productos</a></li>
+    <li><a href="#nosotros">Nosotros</a></li>
+    <li><a href="#pedidos">Pedidos</a></li>
+  </ul>
+</div>
+    <div class="headband-login">
+      <a href="#login">Inicio de Sesión</a>
+    </div>
+  </div>
+</div>
+
+
+  
+<header class="hero">
+    <h1>Perly's</h1>
+    <div class="hero-content">
+      <h2>Moda actualizada para niñas</h2>
+      <p>Todo lo que buscas en un solo lugar</p>
+      <a class="btn" href="#productos">Ver productos</a>
+    </div>  
+</header>
+
+  <!-- Sección de productos -->
+<section id="productos" class="productos">
+  <h2>✨ Top Productos de Perly's ✨</h2>
+  <div class="grid-productos">
+    
+    <!-- Producto 1 -->
+     <div class="card">
+      <video autoplay muted loop playsinline class = "media">
+        <source src="img/video.mp4" type="video/mp4">
+        Tu navegador no soporta videos.
+      </video>
+      <h3>Vestido Casual</h3>
+      <p>S/85.00</p>
+      <button>Agregar al carrito</button>
+    </div>
+    
+    <!-- Producto 2 -->
+    <div class="card">
+      <img src="img/Pantalon.jpeg" alt="Blusa Elegante">
+      <h3>Pantalones</h3>
+      <p>S/60.00</p>
+      <button>Agregar al carrito</button>
+    </div>
+    
+    <!-- Producto 3 -->
+    <div class="card">
+      <img src="img/Panty.jpeg" alt="Jeans Clásicos">
+      <h3>Panty</h3>
+      <p>S/95.00</p>
+      <button>Agregar al carrito</button>
+    </div>
+    
+    <!-- Producto 4 -->
+    <div class="card">
+      <img src="img/Polos.jpeg" alt="Polera Oversize">
+      <h3>Polos</h3>
+      <p>S/75.00</p>
+      <button>Agregar al carrito</button>
+    </div>
+    
+    <!-- Producto 5 -->
+    <div class="card">
+      <img src="img/Vestido manga larga.jpeg" alt="Cartera de Cuero">
+      <h3>Vestidos</h3>
+      <p>S/120.00</p>
+      <button>Agregar al carrito</button>
+    </div>
+    
+    <!-- Producto 6 -->
+    <div class="card">
+      <img src="img/Vestido.jpeg" alt="Zapatos Casual">
+      <h3>Vestido</h3>
+      <p>S/150.00</p>
+      <button>Agregar al carrito</button>
+    </div>
+  </div>
+</section>
+
+
+  <section class="promo">
+    <h2>20% de descuento en tu primer pedido</h2>
+    <p>¡Aprovecha nuestra promoción especial!</p>
+    <a class="btn" href="#pedidos">Pedir ahora</a>
+  </section>
+
+  <section class="explore">
+    <h2>Explore More</h2>
+    <div class="tabs">
+      <button class="active">Poleras</button>
+      <button>Casacas</button>
+      <button>Conjuntos</button>
+      <button>Pantalones</button>
+      <button>Polos</button>
+      <button>Vestidos</button>
+      <button>Importaciones</button>
+    </div>
+  
+    <div class="gallery">
+      <div class="grid-productos">
+          <div class="card">        
+              <img src="img/Conjunto Short.jpeg" alt="Piononos">    
+          </div>
+          <div class="card">
+            <img src="img/Rumbera.jpeg" alt="Bizcochos">
+          </div>
+          <div class="card">
+            <img src="img/Conjunto Araña.jpeg" alt="Postres">
+          </div>
+          <div class="card">
+            <img src="img/Panty con diseño.jpeg" alt="Pizzas">
+          </div>
+          <div class="card">
+            <img src="img/Short.jpeg" alt="Panes">
+          </div>
+          <div class="card">
+            <img src="img/Overol.jpeg" alt="Tortas">
+          </div>
+      </div>
+  </div>
+  </section>
+  
+
+  <section id="nosotros" class="nosotros">
+    <div class="nosotros-content">
+      <div class="nosotros-texto">
+        <h2>Sobre Nosotros</h2>
+        <p>
+          Somos una tienda de moda infantil apasionada por crear prendas cómodas, coloridas 
+          y modernas. Cada diseño está pensado con cariño para que los más pequeños se 
+          sientan únicos y felices.
+        </p>
+      </div>
+      <div class="nosotros-img">
+        <img src="img/nosotros.jpg" alt="Niños felices con ropa de Perly's">
+      </div>
+    </div>
+  </section>
+  
+
+  <section id="pedidos">
+    <h2>Haz tu Pedido</h2>
+    <form>
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre">
+
+      <label for="producto">Producto:</label>
+      <input type="text" id="producto" name="producto">
+
+      <label for="cantidad">Cantidad:</label>
+      <input type="number" id="cantidad" name="cantidad" min="1">
+
+      <input type="submit" value="Enviar Pedido">
+    </form>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div>
+        <h3>Contacto</h3>
+        <p>📞 987 654 321</p>
+        <p>📧 panaderiadelicia@gmail.com</p>
+      </div>
+      <div>
+        <h3>Redes</h3>
+        <p>Facebook · Instagram · WhatsApp</p>
+      </div>
+      <div>
+        <h3>Explora</h3>
+        <p>Inicio · Productos · Nosotros · Pedidos</p>
+      </div>
+    </div>
+    <p class="copy">&copy; 2025 Perly's. Todos los derechos reservados.</p>
+  </footer>
+
+  
+</body>
+</html>
