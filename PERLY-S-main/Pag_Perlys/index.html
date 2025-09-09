@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perly's — Tienda de Ropa infantil</title>
+  <link rel="stylesheet" href="estilos.css" /> 
+</head>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+
+<!-- Bootstrap CSS (CDN) -->
+  <link rel="stylesheet" href="css/bootstrap.min.css" >
+  
+
+<body>
+
+  <!-- Barra superior (headband con login) -->
+<div class="component-headband">
+  <div class="headband-content">
+     <!-- Menú Hamburguesa -->
+    <div class="menu-hamburger">
+  <!-- Checkbox oculto -->
+  <input type="checkbox" id="menu-toggle" hidden>
+  
+  <!-- Icono de hamburguesa -->
+  <label for="menu-toggle" class="menu-icon">
+    <img src="img/menu.png" alt="Menú">
+  </label>
+
+  <!-- Opciones del menú -->
+  <ul class="menu-dropdown">
+    <li><a href="#inicio">🏠 Inicio</a></li>
+    <li><a href="productos.html">📦​ Productos</a></li>
+    <li><a href="nosotros.html"> 😎​Nosotros</a></li>
+    <li><a href="Cotizacion.html">Cotizar</a></li>
+  </ul>
+</div>
+    <div class="headband-login">
+      <a href="#login">Inicio de Sesión</a>
+    </div>
+  </div>
+</div>
+
+
+  
+<header class="hero position-relative" id="inicio" style="height: 400px; overflow: hidden;">
+
+  <div id="carouselExampleSlidesOnly" class="carousel slide position-absolute top-50 start-50 translate-middle w-75 h-75 rounded overflow-hidden" data-bs-ride="carousel" style="z-index: 0;">
+    <div class="carousel-inner h-100">
+      <div class="carousel-item active h-100">
+        <img src="img/Polos.jpeg" class="d-block w-100 h-100" alt="polos" style="object-fit: cover;">
+      </div>
+      <div class="carousel-item h-100">
+        <video class="d-block w-100 h-100" autoplay muted loop playsinline style="object-fit: cover;">
+          <source src="img/video.mp4" type="video/mp4">
+          Tu navegador no soporta video.
+        </video>
+      </div>
+      <div class="carousel-item h-100">
+        <img src="img/Short.jpeg" class="d-block w-100 h-100" alt="shorts" style="object-fit: cover;">
+      </div>
+    </div>
+  </div>
+
+  <h1 class="position-relative" style="color: #d62dc8; text-align: center; margin-top: 0; z-index: 1;">Perly's</h1>
+  
+  <div class="hero-content position-relative text-center mx-auto" style="max-width: 600px; z-index: 1; color: #d62dc8;">
+    <h2>Moda actualizada para niñas</h2>
+    <p>Todo lo que buscas en un solo lugar</p>
+    <a class="btn btn-primary" href="#productos">Ver productos</a>
+  </div>
+
+</header>
+
+
+  <!-- Sección de productos -->
+<section id="productos" class="productos">
+  <h2>✨ Top Productos de Perly's ✨</h2>
+  <div class="grid-productos">
+    
+    <!-- Producto 1 -->
+     <div class="card">
+      <video autoplay muted loop playsinline class = "media">
+        <source src="img/video.mp4" type="video/mp4">
+        Tu navegador no soporta videos.
+      </video>
+      <h3>Vestido Casual</h3>
+      <p>S/85.00</p>
+      <button>Agregar al carrito</button>
+    </div>
+    
+    <!-- Producto 2 -->
+    <div class="card">
+      <img src="img/Pantalon.jpeg" alt="Blusa Elegante">
+      <h3>Pantalones</h3>
+      <p>S/60.00</p>
+      <button>Agregar al carrito</button>
+    </div>
+    
+    <!-- Producto 3 -->
+    <div class="card">
+      <img src="img/Panty.jpeg" alt="Jeans Clásicos">
+      <h3>Panty</h3>
+      <p>S/15.00</p>
+      <button>Agregar al carrito</button>
+    </div>
+    
+    <!-- Producto 4 -->
+    <div class="card">
+      <img src="img/Polos.jpeg" alt="Polera Oversize">
+      <h3>Polos</h3>
+      <p>S/10.00</p>
+      <button>Agregar al carrito</button>
+    </div>
+    
+    <!-- Producto 5 -->
+    <div class="card">
+      <img src="img/Vestido manga larga.jpeg" alt="Cartera de Cuero">
+      <h3>Vestido Manga Larga Jean</h3>
+      <p>S/45.00</p>
+      <button>Agregar al carrito</button>
+    </div>
+    
+    <!-- Producto 6 -->
+    <div class="card">
+      <img src="img/Vestido.jpeg" alt="Zapatos Casual">
+      <h3>Vestido Manga Corta</h3>
+      <p>S/45.00</p>
+      <button>Agregar al carrito</button>
+    </div>
+  </div>
+</section>
+
+
+  <section class="promo">
+    <h2>20% de descuento en tu primer pedido</h2>
+    <p>¡Aprovecha nuestra promoción especial!</p>
+    <a class="btn" href="pedidos.html">Pedir ahora</a>
+  </section>
+
+  <section class="explore">
+    <h2>Explore More</h2>
+    <div class="tabs">
+      <button class="active">Poleras</button>
+      <a href="productos.html">
+        <button >Casacas</button>
+     </a>
+      <button>Conjuntos</button>
+      <button>Pantalones</button>
+      <button>Polos</button>
+      <button>Vestidos</button>
+      <button>Importaciones</button>
+    </div>
+  
+    <div class="gallery">
+      <div class="grid-productos">
+          <div class="card">        
+              <img src="img/Conjunto Short.jpeg" alt="Piononos">    
+          </div>
+          <div class="card">
+            <img src="img/Rumbera.jpeg" alt="Bizcochos">
+          </div>
+          <div class="card">
+            <img src="img/Conjunto Araña.jpeg" alt="Postres">
+          </div>
+          <div class="card">
+            <img src="img/Panty con diseño.jpeg" alt="Pizzas">
+          </div>
+          <div class="card">
+            <img src="img/Short.jpeg" alt="Panes">
+          </div>
+          <div class="card">
+            <img src="img/Overol.jpeg" alt="Tortas">
+          </div>
+      </div>
+  </div>
+  </section>
+  
+
+  <section id="nosotros" class="nosotros">
+    <div class="nosotros-content">
+      <div class="nosotros-texto">
+        <h2>Sobre Nosotros</h2>
+        <p>
+          Somos una tienda de moda infantil apasionada por crear prendas cómodas, coloridas 
+          y modernas. Cada diseño está pensado con cariño para que los más pequeños se 
+          sientan únicos y felices.
+        </p>
+      </div>
+      <div class="nosotros-img">
+        <img src="img/nosotros.jpg" alt="Niños felices con ropa de Perly's">
+      </div>
+    </div>
+  </section>
+  
+
+  
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div>
+        <h3>Contacto</h3>
+        <p>📞 987 654 321</p>
+        <p>📧 panaderiadelicia@gmail.com</p>
+      </div>
+      <div>
+        <h3>Redes</h3>
+        <p>Facebook · Instagram · WhatsApp</p>
+      </div>
+      <div>
+        <h3>Explora</h3>
+        <p>Inicio · Productos · Nosotros · Pedidos</p>
+      </div>
+    </div>
+    <p class="copy">&copy; 2025 Perly's. Todos los derechos reservados.</p>
+  </footer>
+  <!-- Bootstrap JS (CDN) -->
+  <script 
+    src="js/bootstrap.bundle.min.js">
+  </script>
+  
+</body>
+</html>
