@@ -1,0 +1,17 @@
+/* styles.css */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #5a9deb,#a761e4, #e774e9, #5a9deb);
+    font-family: Arial, sans-serif;
+    color: white; /* texto blanco para buen contraste */
+  }
+  
+  .form-container {
+    background: rgb(134, 240, 240);
+    padding: 30px;
+    border-radius: 10px;
+    color: #ffffff;
+  }
+  

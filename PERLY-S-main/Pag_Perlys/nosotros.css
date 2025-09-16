@@ -1,0 +1,147 @@
+/* === nosotros.css === */
+
+/* Fondo general animado */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(-45deg, #ffdde1, #ee9ca7, #fad0c4, #fbc2eb);
+    background-size: 400% 400%;
+    animation: fondoAnimado 15s ease infinite;
+    color: #333;
+  }
+  
+  /* Animación fondo */
+  @keyframes fondoAnimado {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+  
+  /* Navbar */
+  .navbar {
+    background: rgba(255,255,255,0.85) !important;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+  
+  .navbar .navbar-brand span {
+    color: #b30059;
+    font-weight: bold;
+    font-size: 1.4rem;
+  }
+  
+  /* Hero */
+  section.bg-primary {
+    background: linear-gradient(135deg, #b30059, #ff6fa0, #ff99cc);
+    color: #fff;
+    animation: fadeInHero 1.5s ease;
+  }
+  
+  @keyframes fadeInHero {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  /* Contenido principal */
+  section .container h2 {
+    color: #b30059;
+    margin-bottom: 20px;
+    animation: fadeInDown 1s ease;
+  }
+  
+  @keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  section .container p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    text-align: justify;
+    animation: fadeInUp 1s ease;
+  }
+  
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  /* Imagenes */
+  img.rounded.shadow {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+  }
+  
+  img.rounded.shadow:hover {
+    transform: scale(1.05) rotate(-2deg);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  }
+  
+  /* Valores (cards) */
+  .card {
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+  }
+  
+  .card-title {
+    color: #b30059;
+    font-weight: bold;
+  }
+  
+  .card i {
+    transition: transform 0.3s ease;
+  }
+  
+  .card:hover i {
+    transform: scale(1.2);
+  }
+  
+  /* Footer */
+  footer {
+    background: #2c003e;
+    color: #fff;
+    text-align: center;
+    padding: 20px 10px;
+    font-size: 0.9rem;
+  }
+  
+  /* Botones flotantes */
+  .social-float {
+    position: fixed;
+    top: 40%;
+    right: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    z-index: 2000;
+  }
+  
+  .social-float a {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 24px;
+    color: #fff;
+    text-decoration: none;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    transition: transform 0.3s, opacity 0.3s;
+  }
+  
+  .social-float a:hover {
+    transform: scale(1.2);
+    opacity: 0.9;
+  }
+  
+  /* Colores redes */
+  .facebook { background: #1877f2; }
+  .instagram { background: #e4405f; }
+  .whatsapp { background: #25d366; }
+  .tiktok { background: #000; }

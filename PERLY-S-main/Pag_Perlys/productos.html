@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Explore More - Perly's</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="estilos.css" />
+  
+</head>
+<body>
+
+<!-- Barra superior con menú hamburguesa y login -->
+<div class="component-headband">
+  <div class="headband-content">
+    <div class="menu-hamburger">
+      <input type="checkbox" id="menu-toggle" hidden>
+      <label for="menu-toggle" class="menu-icon">
+        <img src="img/menu.png" alt="Menú" />
+      </label>
+      <ul class="menu-dropdown">
+        <li><a href="index.html" >🏠 Inicio</a></li>
+        <li><a href="productos.html">📦 Productos</a></li>
+        <li><a href="nosotros.html">😎 Nosotros</a></li>
+        <li><a href="Cotizacion.html">📋 Cotizar</a></li>
+      </ul>
+    </div>
+    <div class="headband-login">
+      <a href="ini_sesion.html">Inicio de Sesión</a>
+      <a href="new_user.html">Crear Usuario</a>
+    </div>
+  </div>
+</div>
+
+    padding-top: 60px; 
+
+  
+<header class="hero position-relative" id="inicio" style="height: 400px; overflow: hidden;">
+
+    <div class="position-absolute top-0 start-0 w-100 h-100 overflow-hidden" 
+       style="z-index: 0;">
+    <img src="img/perlys.jpg" alt="Polos" class="w-100 h-100" style="object-fit: cover;">
+  </div>
+  
+  <h1 class="position-relative" style="color: #d62dc8; text-align: center; margin-top: 0; z-index: 1;">Perly's</h1>
+  
+  <div class="hero-content position-relative text-center mx-auto" style="max-width: 600px; z-index: 1; color: #d62dc8;">
+    <h2>Moda actualizada para niñas</h2>
+    <p>Todo lo que buscas en un solo lugar</p>
+    <a class="btn btn-primary" href="#productos">Ver productos</a>
+  </div>
+</header>
+   
+
+<!-- Sección Explore More -->
+<section class="explore">
+  <h2>Explore More</h2>
+  <div class="tabs">
+    <button class="active">Poleras</button>
+    <a href="productos.html"><button>Casacas</button></a>
+    <button>Conjuntos</button>
+    <button>Pantalones</button>
+    <button>Polos</button>
+    <button>Vestidos</button>
+    <button>Importaciones</button>
+  </div>
+
+  <div class="gallery">
+    <div class="grid-productos">
+      <div class="card">
+        <img src="img/Conjunto Short.jpeg" alt="Conjunto Short" />
+      </div>
+      <div class="card">
+        <img src="img/Rumbera.jpeg" alt="Rumbera" />
+      </div>
+      <div class="card">
+        <img src="img/Conjunto Araña.jpeg" alt="Conjunto Araña" />
+      </div>
+      <div class="card">
+        <img src="img/Panty con diseño.jpeg" alt="Panty con diseño" />
+      </div>
+      <div class="card">
+        <img src="img/Short.jpeg" alt="Short" />
+      </div>
+      <div class="card">
+        <img src="img/Overol.jpeg" alt="Overol" />
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+    <div class="footer-content">
+      <div>
+        <h3>Contacto</h3>
+        <p>📞 940 042 294</p>
+        <p>📧 moda_perlys@gmail.com</p>
+      </div>
+      <div>
+        <h3>Redes</h3>
+        <p>
+          <a href="https://www.facebook.com/p/Perlys-Moda-100064165537001/?locale=uk_UA" class="custom-link" style="display: inline-flex; align-items: center; gap: 8px;">
+          <img  src="img/fb.png"  alt="Facebook" class="img-fluid" style="width: 20px;">
+          Facebook
+        </a>
+        
+        <style>
+          .custom-link {
+            color: inherit;
+            text-decoration: none;
+          }
+          
+          .custom-link:hover,
+          .custom-link:focus {
+            text-decoration: underline;
+          }
+          </style>  
+        </p>
+        <p>
+          <a href="https://www.tiktok.com/@modaperlys?_t=8p60CYtJXOQ&_r=1" class="custom-link" style="display: inline-flex; align-items: center; gap: 8px;">
+          <img  src="img/tk.png"  alt="Facebook" class="img-fluid" style="width: 20px;">
+          Tiktok
+        </a>
+        
+        <style>
+          .custom-link {
+            color: inherit;
+            text-decoration: none;
+          }
+          
+          .custom-link:hover,
+          .custom-link:focus {
+            text-decoration: underline;
+          }
+          </style>  
+        </p>
+        <p>
+          <a href="https://www.facebook.com/p/Perlys-Moda-100064165537001/?locale=uk_UA" class="custom-link" style="display: inline-flex; align-items: center; gap: 8px;">
+          <img  src="img/ig.jpg"  alt="Facebook" class="img-fluid" style="width: 20px;">
+          Instagram
+        </a>
+        
+        <style>
+          .custom-link {
+            color: inherit;
+            text-decoration: none;
+          }
+          
+          .custom-link:hover,
+          .custom-link:focus {
+            text-decoration: underline;
+          }
+          </style>  
+        </p>
+      </div>
+      <div>
+        <h3>Explora</h3>
+        <p><a href=#inicio class="custom-link" > 🏠 Inicio</a> </p> 
+        <p><a href="productos.html" class="custom-link" >📦 Productos </a></p>
+        <p><a href="nosotros.html" class="custom-link" >😎 Nosotros </a></p> 
+        <p><a href="Cotizar" class="custom-link" > 📋 Cotizar </a></p>
+      </div>
+    </div>
+    <p class="copy">&copy; 2025 Perly's. Todos los derechos reservados.</p>
+  </footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
